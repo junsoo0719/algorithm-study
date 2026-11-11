@@ -24,3 +24,4 @@ Java 21을 사용한 코딩테스트 대비 알고리즘 문제 풀이 기록입
 | 디스크 컨트롤러 | Lv.3 | [42627](https://school.programmers.co.kr/learn/courses/30/lessons/42627) | 2026-11-23 | 정렬, 우선순위 큐, 시뮬레이션 |
 | 주식가격 | Lv.2 | [42584](https://school.programmers.co.kr/learn/courses/30/lessons/42584) | 2026-11-25 | 단조 스택 |
 | 섬 연결하기 | Lv.3 | [42861](https://school.programmers.co.kr/learn/courses/30/lessons/42861) | 2026-12-07 | 최소 신장 트리(MST), 크루스칼, Union-Find |
+| 타겟 넘버 | Lv.2 | [43165](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | 2026-12-09 | DFS, 완전 탐색 |
