@@ -17,6 +17,7 @@ Java 21을 사용한 코딩테스트 대비 알고리즘 문제 풀이 기록입
 | 프로세스 | Lv.2 | [42587](https://school.programmers.co.kr/learn/courses/30/lessons/42587) | 2026-11-20 | 큐, 우선순위별 개수 배열, 시뮬레이션 |
 | 주식가격 | Lv.2 | [42584](https://school.programmers.co.kr/learn/courses/30/lessons/42584) | 2026-11-25 | 단조 스택 |
 | 타겟 넘버 | Lv.2 | [43165](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | 2026-12-09 | DFS, 완전 탐색 |
+| 배달 | Lv.2 | [12978](https://school.programmers.co.kr/learn/courses/30/lessons/12978) | 2026-12-14 | 다익스트라, 우선순위 큐 |
 
 ## [Lv.3](프로그래머스/Lv.3)
 
