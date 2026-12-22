@@ -21,6 +21,7 @@ Java 21을 사용한 코딩테스트 대비 알고리즘 문제 풀이 기록입
 | 구명보트 | Lv.2 | [42885](https://school.programmers.co.kr/learn/courses/30/lessons/42885) | 2026-12-15 | 그리디, 정렬, 투 포인터 |
 | 귤 고르기 | Lv.2 | [138476](https://school.programmers.co.kr/learn/courses/30/lessons/138476) | 2026-12-16 | 그리디, HashMap, 정렬 |
 | 전력망을 둘로 나누기 | Lv.2 | [86971](https://school.programmers.co.kr/learn/courses/30/lessons/86971) | 2026-12-17 | 트리, DFS, 서브트리 크기 계산 |
+| N개의 최소공배수 | Lv.2 | [12953](https://school.programmers.co.kr/learn/courses/30/lessons/12953) | 2026-12-23 | 유클리드 호제법, 최대공약수, 최소공배수 |
 
 ## [Lv.3](프로그래머스/Lv.3)
 
